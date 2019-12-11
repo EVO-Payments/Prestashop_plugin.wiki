@@ -1,22 +1,22 @@
 # Installation of EVO Payments Plugin for PrestaShop 1.6
 
 ## Introduction
-This manual is for the installation, configuration and the use of the payment module for PrestaShop1.6 and EVO Payments.
+This manual is for the installation, configuration and the use of the payment module for PrestaShop 1.6 and EVO Payments.
 
 System requirements:
 * PHP 7.1 or greater, refer to https://www.php.net/downloads.php 
 *	Download PrestaShop1.6 from https://www.prestashop.com/en/previous-versions and install it
 * 	MySQL 5.6 or greater (or MariaDB 10 or greater)
 * 	EVO Payments Merchant ID / password
-* 	EVO Payments plugin distribution package
+* 	EVO Payments plugin distribution package: download the code as a zip file, unzip it, create a new folder called "evopayments", copy the extracted files to the evopayments folder and zip it to create "evopayments.zip"
 
 Before we dive into installation part, we have the below assumptions:
-* You have installed PHP and PrestaShop1.6 properly
-* You have PrestaShop1.6 administrator login details
+* You have installed PHP and PrestaShop 1.6 properly
+* You have PrestaShop 1.6 administrator login details
 
 Notes: 
 * We recommend before getting started you take a full backup of your website.
-* Installation & screenshots are based on PrestShop1.6.18 version
+* Installation & screenshots are based on PrestShop 1.6.18 version
 
 ## Installation & Configuration
 1.	Install the module like any PrestaShop module by going to Modules and Services > Module and Services page, click on the button ‘Add a new module’ on the top right, then select the .zip file from local and click on ‘Upload this module’ button.
